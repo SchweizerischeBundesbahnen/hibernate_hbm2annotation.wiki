@@ -9,7 +9,7 @@ These steps worked well for us and our codebase, but your mileage may vary.
 ## Preparation
 
 ### Tooling
-This script requires PHP >= 7.2 to run. Downlaod the [current stable PHP](https://secure.php.net/downloads.php).\
+This script requires PHP >= 7.2 to run. Download the [current stable PHP](https://secure.php.net/downloads.php).\
 Install it and test your environment by running `php -version`. \
 It helps if you know some PHP in case you need to adjust the script for your codebase.
 
