@@ -61,7 +61,9 @@ to `addAnnotatedClass(Customer.class)`.
 
 To do this automatically, you need to set the `$activatorFiles` variable correctly
 in `config.php` \
-and pass the `--migrateHbmToClassRegistration` argument. For further informations [read](https://github.com/SchweizerischeBundesbahnen/hibernate_hbm2annotation/blob/master/Hbm/RegistrationMigrator.php)### Testing
+and pass the `--migrateHbmToClassRegistration` argument. For further informations [read](https://github.com/SchweizerischeBundesbahnen/hibernate_hbm2annotation/blob/master/Hbm/RegistrationMigrator.php)
+
+### Testing
 Hibernate is perfectly capable happy running hbm and Annotations side-by-side in
 different classes. You can now run your unit-tests.
 
