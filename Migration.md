@@ -27,6 +27,7 @@ There are some CLI options to run with `migrate.php`. The most important ones ar
 --migrateHbmToClassRegistration         # automatically registers your class
 --addTransient                          # adds @Transient automatically
 ```
+The full list can be found in [migrate.php](https://github.com/SchweizerischeBundesbahnen/hibernate_hbm2annotation/blob/master/migrate.php).
 
 ### The migration
 When you have located the file of your choice, say `Customer.hbm.xml` we can start:
