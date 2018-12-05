@@ -68,7 +68,7 @@ bag                35
 list-index         6
 composite-element  3
 one-to-one         2
-property_formula   16
+property_formula   15
 ```
 
 You can use those informations to plan the amount of work / manual work
