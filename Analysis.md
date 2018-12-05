@@ -71,4 +71,4 @@ one-to-one         2
 property_formula   16
 ```
 
-You can use those informations to plan the ammount of work / manual work
+You can use those informations to plan the amount of work / manual work
